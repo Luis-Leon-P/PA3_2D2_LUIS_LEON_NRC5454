@@ -1,0 +1,360 @@
+fileFormatVersion: 2
+guid: e9da277b0175354499e5e2001fca66f7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2190527527871474132
+    second: PORTAL RED-Sheet_0
+  - first:
+      213: -2093005763328308526
+    second: PORTAL RED-Sheet_1
+  - first:
+      213: -748864530130349746
+    second: PORTAL RED-Sheet_2
+  - first:
+      213: -2773786586694701970
+    second: PORTAL RED-Sheet_3
+  - first:
+      213: 4904054140663961109
+    second: PORTAL RED-Sheet_4
+  - first:
+      213: -8445813223262231581
+    second: PORTAL RED-Sheet_5
+  - first:
+      213: 2876622342210829832
+    second: PORTAL RED-Sheet_6
+  - first:
+      213: 5146944091814518638
+    second: PORTAL RED-Sheet_7
+  - first:
+      213: -4032743746139055978
+    second: PORTAL RED-Sheet_8
+  - first:
+      213: 4050579249874781396
+    second: PORTAL RED-Sheet_9
+  - first:
+      213: 7456888268982239494
+    second: PORTAL RED-Sheet_10
+  - first:
+      213: -479724011549792519
+    second: PORTAL RED-Sheet_11
+  - first:
+      213: 7933579574847147926
+    second: PORTAL RED-Sheet_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PORTAL RED-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 8
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d96e714e21566e10800000000000000
+      internalID: 2190527527871474132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PORTAL RED-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 8
+        width: 26
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da88f3f85624f2e0800000000000000
+      internalID: -2093005763328308526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PORTAL RED-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 7
+        width: 26
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e41d0b07daf7b95f0800000000000000
+      internalID: -748864530130349746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PORTAL RED-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 6
+        width: 27
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5161f851243be0440800000000000000
+      internalID: 4904054140663961109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PORTAL RED-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 6
+        width: 27
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3682c0f917aca80800000000000000
+      internalID: -8445813223262231581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PORTAL RED-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 6
+        width: 27
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ebd6c77c0dbe720800000000000000
+      internalID: 2876622342210829832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PORTAL RED-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 6
+        width: 27
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f566fb16e9d6740800000000000000
+      internalID: 5146944091814518638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PORTAL RED-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 9
+        width: 27
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6981435ede0d808c0800000000000000
+      internalID: -4032743746139055978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b9dec290ee153fe499315e8c8c64eee0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      PORTAL RED-Sheet_0: 2190527527871474132
+      PORTAL RED-Sheet_1: -2093005763328308526
+      PORTAL RED-Sheet_10: 7456888268982239494
+      PORTAL RED-Sheet_11: -479724011549792519
+      PORTAL RED-Sheet_12: 7933579574847147926
+      PORTAL RED-Sheet_2: -748864530130349746
+      PORTAL RED-Sheet_3: -2773786586694701970
+      PORTAL RED-Sheet_4: 4904054140663961109
+      PORTAL RED-Sheet_5: -8445813223262231581
+      PORTAL RED-Sheet_6: 2876622342210829832
+      PORTAL RED-Sheet_7: 5146944091814518638
+      PORTAL RED-Sheet_8: -4032743746139055978
+      PORTAL RED-Sheet_9: 4050579249874781396
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
